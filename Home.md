@@ -2,7 +2,7 @@ Welcome to the Fasty Framework Wiki!
 
 #  Compiling fasty web application on windows
 1. Install an C++ compiler, i suggest mingw downloadable from here [MinGW Compiler](http://mingw.org/)
-2. I suggest you to use Command Prompt. ![](https://imgur.com/rxe8oYu) So with cmd we type in `mkdir ` ![mkdir command](https://imgur.com/uu1eiNQ)
+2. I suggest you to use Command Prompt. ![](https://ibb.co/DYCN85v) So with cmd we type in `mkdir ` ![mkdir command](https://imgur.com/uu1eiNQ)
 3. Later on we download fasty web framework from github ![fasty](https://imgur.com/2RonKjm) ![](https://imgur.com/47LVwg9)
 4. Then we extract the fasty core on the forlder ![](https://imgur.com/wV4NXyo)
 5. Later on under the command prompt we navigate to our fasty directory ![](https://imgur.com/7GlVnnO) and later on the source directory ![](https://imgur.com/trkRqGw)
